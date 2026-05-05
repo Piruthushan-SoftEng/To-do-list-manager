@@ -1,0 +1,137 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(-45deg, #020237, #050a4f, #02103f, #1e3c72);
+  background-size: 400% 400%;
+  animation: gradientShift 18s ease infinite;
+  color: #f5f5f5;
+  text-align: center;
+  padding: 30px;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.todo-app {
+  background: rgba(126, 154, 236, 0.407);
+  padding: 35px;
+  border-radius: 20px;
+  max-width: 700px;
+  width: 100%;
+  margin: auto;
+  backdrop-filter: blur(15px);
+  box-shadow: 0 10px 30px rgba(79, 19, 218, 0.879);
+  animation: fadeIn 1s ease-in-out;
+}
+
+h2, h3 {
+  color: #e806e8;
+  text-shadow: 0 3px 12px rgba(0, 0, 0, 0.7);
+  margin-bottom: 15px;
+}
+
+select, input {
+  padding: 12px;
+  margin: 10px;
+  border-radius: 12px;
+  border: 2px solid transparent;
+  outline: none;
+  background: rgba(178, 45, 45, 0.936);
+  color: #c90a0a;
+  font-size: 15px;
+  transition: 0.4s;
+}
+
+select:focus, input:focus {
+  background: rgba(146, 19, 19, 0.3);
+  border-color: #ffd700;
+  box-shadow: 0 0 15px #ffd700;
+}
+
+button {
+  position: relative;
+  padding: 12px 20px;
+  margin: 8px;
+  border: none;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #4000ff, #ff9900);
+  color: #000;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.4);
+  overflow: hidden;
+}
+
+button::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: rgba(255,255,255,0.4);
+  transform: skewX(-20deg);
+  transition: left 0.6s;
+}
+
+button:hover::after {
+  left: 100%;
+}
+
+button:hover {
+  background: linear-gradient(135deg, #aa00ff, #ff0000);
+  transform: scale(1.08);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.6);
+}
+
+ul li {
+  background: rgba(255,255,255,0.12);
+  margin: 10px 0;
+  padding: 12px;
+  border-radius: 14px;
+  transition: 0.3s;
+}
+
+ul li:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.5);
+}
+
+.congrats {
+  font-size: 28px;
+  font-weight: bold;
+  color: #4CAF50;
+  text-align: center;
+  margin-top: 30px;
+  text-shadow: 0 4px 12px rgba(0,0,0,0.7);
+  animation: popUp 0.8s ease forwards;
+}
+
+#blast {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(25px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes popUp {
+  0% { transform: scale(0.5); opacity: 0; }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+@keyframes gradientShift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+

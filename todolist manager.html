@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Todo List Manager</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- responsive -->
+  <link rel="stylesheet" href="styel.css">
+</head>
+<body>
+
+<div class="todo-app">
+  <h2>Todo List Manager</h2>
+
+  <!-- Category -->
+  <select id="category">
+    <option value="Student">🎓Student</option>
+    <option value="Gym">🏋️Gym</option>
+    <option value="Homemakers">👩‍🍳Homemakers</option>
+    <option value="Fitness">🏃‍♂️Fitness Enthusiasts</option>
+  </select>
+
+  <input type="text" id="taskInput" placeholder="Enter task">
+  <button onclick="addTask()">Add Task</button>
+
+  <!-- Task List -->
+  <ul id="taskList"></ul>
+
+  <!-- Filters -->
+  <div class="filters">
+    <button onclick="renderTasks('all')">All</button>
+    <button onclick="renderTasks('pending')">Pending</button>
+    <button onclick="renderTasks('completed')">Completed</button>
+    <button onclick="clearAll()">Clear All</button>
+  </div>
+</div>
+
+<!-- Congrats Popup -->
+<div id="congratsPopup" class="popup">
+  <h2>🎉 Congratulations! 🎉</h2>
+  <p>All tasks completed successfully!</p>
+</div>
+
+<script src="todo list styel logic .js"></script>
+</body>
+</html>
+
